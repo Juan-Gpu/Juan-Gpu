@@ -1,0 +1,25 @@
+name: samsara.exe
+
+on:
+  schedule:
+    - cron: "0 0 * * *" # once a day
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  samsara:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: RchrdAriza/samsara-exe@v1
+        with:
+          fx: floyd
+          palette: amber
+          dot: 8
+          sort: stars
+          layout: landscape
+          name_text: "Juan Gutierrez"
+          name_style: shade
+          name_deco: bars
+          timezone: "America/Bogota"
