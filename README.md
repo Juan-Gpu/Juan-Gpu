@@ -54,22 +54,21 @@ Actualmente me encuentro explorando el desarrollo de aplicaciones impulsadas por
 
 ---
 
-# 📊 GitHub Analytics
+# 📊 GitHub Stats
 
 <div align="center">
 
+<img src="https://github-stats-extended.vercel.app/api?username=Juan-Gpu&theme=tokyonight&hide_border=false"/>
+<br/>
+<img src="https://github-readme-streak-stats-eight.vercel.app/?user=Juan-Gpu&theme=tokyonight&hide_border=false"/>
+<br/>
+<img src="https://github-stats-extended.vercel.app/api/top-langs/?username=Juan-Gpu&theme=tokyonight&hide_border=false&layout=compact"/>
 
-<img height="170em" src="https://github-readme-streak-stats.herokuapp.com/?user=Juan-Gpu&theme=github-dark-blue&hide_border=true"/>
+## 🏆 GitHub Trophies
+
+<img src="https://github-trophies.vercel.app/?username=Juan-Gpu&theme=radical&no-frame=false&no-bg=true&margin-w=4&column=6"/>
 
 </div>
-
-<br>
-
-<div align="center">
-
-
-</div>
-
 ---
 
 # 📋 GitHub Summary
