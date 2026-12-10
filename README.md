@@ -1,8 +1,10 @@
 <div align="center" id="top">
 
-# Juan G 👋
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github.com/Juan-Gpu/Juan-Gpu/raw/samsara/samsara-dark.gif">
+  <img alt="samsara.exe" src="https://github.com/Juan-Gpu/Juan-Gpu/raw/samsara/samsara.gif">
+</picture>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=700&lines=Software+Developer+🚀;Full+Stack+Developer;React+%26+Next.js+Enthusiast;Building+with+AI+and+Automation;Always+Learning+💡" alt="Typing SVG"/>
 
 <br>
 
@@ -56,7 +58,6 @@ Actualmente me encuentro explorando el desarrollo de aplicaciones impulsadas por
 
 <div align="center">
 
-<img height="170em" src="https://github-readme-stats.vercel.app/api?username=Juan-Gpu&show_icons=true&theme=github_dark&hide_border=true&count_private=true"/>
 
 <img height="170em" src="https://github-readme-streak-stats.herokuapp.com/?user=Juan-Gpu&theme=github-dark-blue&hide_border=true"/>
 
@@ -66,17 +67,6 @@ Actualmente me encuentro explorando el desarrollo de aplicaciones impulsadas por
 
 <div align="center">
 
-<img height="170em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Juan-Gpu&layout=compact&theme=github_dark&hide_border=true"/>
-
-</div>
-
----
-
-# 📈 Contribution Graph
-
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Juan-Gpu&bg_color=0d1117&color=58A6FF&line=3FB950&point=FFFFFF&area=true&hide_border=true"/>
 
 </div>
 
@@ -92,25 +82,15 @@ Actualmente me encuentro explorando el desarrollo de aplicaciones impulsadas por
 
 ---
 
-# 🏆 GitHub Trophies
+# 🎵 RetroPod
 
 <div align="center">
 
-<img src="https://github-profile-trophy.vercel.app/?username=Juan-Gpu&theme=algolia&no-frame=true&no-bg=true&row=2&column=4"/>
-
-</div>
-
----
-
-# 🎵 Spotify
-
-<div align="center">
-
-<a href="https://open.spotify.com/user/xjuangutierrezx">
-
-<img src="https://spotify-recently-played-readme.vercel.app/api?user=xjuangutierrezx&count=5"/>
-
+<a href="https://retro-podweb.vercel.app/">
+<img width="260" alt="RetroPod" src="https://github.com/RchrdAriza/RetroPod/raw/HEAD/fastlane/metadata/android/en-US/images/phoneScreenshots/1_en-US.png"/>
 </a>
+
+**Un iPod Classic en el navegador.** Clic en la imagen para probarlo.
 
 </div>
 
